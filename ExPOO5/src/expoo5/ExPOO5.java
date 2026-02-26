@@ -4,16 +4,17 @@ package expoo5;
 
 public class ExPOO5 {
 
-   
+
     public static void main(String[] args) {
-      double nota1 = 5;
-      double nota2 = 5;
-      
-      double conta = nota1 += nota2 / 2;
-      
-        System.out.println(conta);
-      
-      
+
+        Aluno ObjAluno = new Aluno();
+        
+        ObjAluno.nome = "Vitor";
+        ObjAluno.nota1 = 10;
+        ObjAluno.nota2 = 10;
+        ObjAluno.calcularMedia();
+        ObjAluno.verificarSituacao();
+        
     }
     
 }
